@@ -20,3 +20,7 @@ Then run `/reload` in pi. To try it without installing: `pi -e ./banner.ts`.
 
 Pompompurin and My Melody are characters owned by Sanrio. This is an unofficial
 fan project, not affiliated with or endorsed by Sanrio.
+
+## License
+
+MIT
